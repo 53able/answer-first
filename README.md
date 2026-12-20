@@ -3,7 +3,7 @@
 # 「結局どうすればいい？」に、結論と最初の一手で答えるスキル
 
 込み入った相談をAIにすると、論点が長く並ぶだけで、何から手をつければよいかが残らないことがあります。
-`conclusion-first-problem-solving` は、Claude Code と Codex に、結論と次の行動を先に答えさせるスキルです。
+`answer-first` は、Claude Code と Codex に、結論と次の行動を先に答えさせるスキルです。
 
 同じ6つの相談で比べると、評価項目の合格率は、スキルなしで38%、スキルありで82%でした。
 6件をモデルが採点した、初期の版での観測値です（Claude Sonnet、effort low、各1回）。効果を保証する数字ではありません。
@@ -30,10 +30,10 @@
 
 ```bash
 # Claude Code と Codex の両方に入れる
-npx skills add 53able/conclusion-first-problem-solving --skill conclusion-first-problem-solving -a claude-code -a codex
+npx skills add 53able/answer-first --skill answer-first -a claude-code -a codex
 
 # ユーザー全体で使う場合は -g を付ける
-npx skills add 53able/conclusion-first-problem-solving --skill conclusion-first-problem-solving -a claude-code -a codex -g
+npx skills add 53able/answer-first --skill answer-first -a claude-code -a codex -g
 ```
 
 ## 使い方
@@ -42,8 +42,8 @@ npx skills add 53able/conclusion-first-problem-solving --skill conclusion-first-
 
 | エージェント | 呼び方 |
 |---|---|
-| Claude Code | `/conclusion-first-problem-solving 月次解約率が半年で1.2%から2.1%に上がった。何から手をつけるべきか` |
-| Codex | `$conclusion-first-problem-solving 月次解約率が半年で1.2%から2.1%に上がった。何から手をつけるべきか` |
+| Claude Code | `/answer-first 月次解約率が半年で1.2%から2.1%に上がった。何から手をつけるべきか` |
+| Codex | `$answer-first 月次解約率が半年で1.2%から2.1%に上がった。何から手をつけるべきか` |
 
 名前で呼ぶのには理由があります。相談系の質問では、エージェントがスキルを使わずに直接答えることが多く、自動では呼ばれにくいためです。
 
@@ -73,7 +73,7 @@ Codex のモデル（GPT 系）に回答させる計測は、していません�
 ## 構成
 
 ```
-skills/conclusion-first-problem-solving/
+skills/answer-first/
   SKILL.md                 手順の本体
   references/
     modes.md               問題タイプ別の深さ
