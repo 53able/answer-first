@@ -86,7 +86,7 @@ evals/cases.json           評価に使った6つの相談と13の評価項目
 
 ## 着想
 
-問題解決を7つのステップで進め、問題の性質に合わせて各ステップの深さを変える考え方は、Charles Conn と Robert McLean の著書『Bulletproof Problem Solving』（Wiley、2018年）から着想を得ています。
+問題解決を7つのステップで進め、問題の性質に合わせて各ステップの深さを変える考え方は、Charles Conn と Robert McLean の著書『Bulletproof Problem Solving』（Wiley、2019年）から着想を得ています。
 このスキルは著者・出版社と関係がなく、承認も受けていません。スキルの文章は独自に書いたものです。
 
 ## ライセンス
