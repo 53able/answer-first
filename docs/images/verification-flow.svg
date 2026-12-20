@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="t d" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+<title id="t">回答を出す前の検算の流れ</title>
+<desc id="d">回答を書き終えたら、数値や日付、または後から戻しにくい判断を含むかを確かめる。含むときは、回答の全文と元の依頼文を別の呼び出しに渡して検算と修正をさせ、直した全文を出す。数値も日付もない短い回答は、そのまま出す。36回答の比較で、誤りを含む回答は31%から17%に減り、費用と時間はおよそ2倍になった。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker></defs>
+<rect width="960" height="400" fill="#fff"/>
+<text x="40" y="40" font-size="18" font-weight="700" fill="#0f172a">回答を出す前の検算</text>
+<rect x="40" y="130" width="150" height="56" rx="10" fill="#fff" stroke="#475569" stroke-width="2"/>
+<text x="115" y="164" text-anchor="middle" font-size="15" fill="#334155">回答を書き終える</text>
+<line x1="190" y1="158" x2="248" y2="158" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="360,88 470,158 360,228 250,158" fill="#fff" stroke="#475569" stroke-width="2"/>
+<text x="360" y="148" text-anchor="middle" font-size="14" fill="#334155">数値・日付、または</text>
+<text x="360" y="170" text-anchor="middle" font-size="14" fill="#334155">戻しにくい判断を含むか</text>
+<line x1="470" y1="158" x2="548" y2="158" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="509" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">含む</text>
+<rect x="550" y="118" width="220" height="80" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="660" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">別の呼び出しで検算・修正</text>
+<text x="660" y="176" text-anchor="middle" font-size="13" fill="#334155">回答の全文と依頼文を渡す</text>
+<line x1="770" y1="158" x2="808" y2="158" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#b)"/>
+<rect x="810" y="130" width="120" height="56" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="870" y="164" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">直した全文</text>
+<line x1="360" y1="228" x2="360" y2="286" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="372" y="262" font-size="13" fill="#64748b">含まない短い回答</text>
+<rect x="300" y="288" width="120" height="48" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<text x="360" y="318" text-anchor="middle" font-size="15" fill="#475569">そのまま出す</text>
+<text x="550" y="236" font-size="13" fill="#334155">誤りを含む回答 31% → 17%（36回答）</text>
+<text x="550" y="258" font-size="13" fill="#334155">費用と時間はおよそ2倍</text>
+</svg>

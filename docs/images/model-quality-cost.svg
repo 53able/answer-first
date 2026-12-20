@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="t d" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+<title id="t">モデルと effort ごとの合格率と費用</title>
+<desc id="d">12通りの組み合わせを同じ6つの相談で3回ずつ計測し、2つの採点者の合格率を平均した。Fable high が89.5%で最も高く、Fable は3種が上位を占める。Sonnet low は81.0%で、費用は1回答0.106ドルとFable highの約5分の1。Haikuは費用がほぼかからないが合格率は63〜72%。</desc>
+<rect width="960" height="560" fill="#fff"/>
+<text x="40" y="40" font-size="18" font-weight="700" fill="#0f172a">合格率と1回答あたりの費用</text>
+<text x="40" y="64" font-size="13" fill="#64748b">6つの相談を各3回。合格率は、Fable と Astra の採点の平均。濃い棒は推奨</text>
+<text x="190" y="116" text-anchor="end" font-size="14" font-weight="700" fill="#1e3a8a">Fable / high</text>
+<rect x="200" y="102" width="519.1" height="20" fill="#1d4ed8"/>
+<text x="727.1" y="117" font-size="14" fill="#334155">89.5%　$0.575</text>
+<text x="190" y="146" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Fable / medium</text>
+<rect x="200" y="132" width="506.9" height="20" fill="#cbd5e1"/>
+<text x="714.9" y="147" font-size="14" fill="#334155">87.4%　$0.347</text>
+<text x="190" y="176" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Fable / low</text>
+<rect x="200" y="162" width="499.4" height="20" fill="#cbd5e1"/>
+<text x="707.4" y="177" font-size="14" fill="#334155">86.1%　$0.340</text>
+<text x="190" y="206" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Sonnet / high</text>
+<rect x="200" y="192" width="478.5" height="20" fill="#cbd5e1"/>
+<text x="686.5" y="207" font-size="14" fill="#334155">82.5%　$0.180</text>
+<text x="190" y="236" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Opus / high</text>
+<rect x="200" y="222" width="474.7" height="20" fill="#cbd5e1"/>
+<text x="682.7" y="237" font-size="14" fill="#334155">81.8%　$0.258</text>
+<text x="190" y="266" text-anchor="end" font-size="14" font-weight="700" fill="#1e3a8a">Sonnet / low</text>
+<rect x="200" y="252" width="469.8" height="20" fill="#1d4ed8"/>
+<text x="677.8" y="267" font-size="14" fill="#334155">81.0%　$0.106</text>
+<text x="190" y="296" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Opus / low</text>
+<rect x="200" y="282" width="463.7" height="20" fill="#cbd5e1"/>
+<text x="671.7" y="297" font-size="14" fill="#334155">80.0%　$0.098</text>
+<text x="190" y="326" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Opus / medium</text>
+<rect x="200" y="312" width="457.3" height="20" fill="#cbd5e1"/>
+<text x="665.3" y="327" font-size="14" fill="#334155">78.8%　$0.175</text>
+<text x="190" y="356" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Sonnet / medium</text>
+<rect x="200" y="342" width="455.9" height="20" fill="#cbd5e1"/>
+<text x="663.9" y="357" font-size="14" fill="#334155">78.6%　$0.117</text>
+<text x="190" y="386" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Haiku / high</text>
+<rect x="200" y="372" width="416.1" height="20" fill="#cbd5e1"/>
+<text x="624.1" y="387" font-size="14" fill="#334155">71.8%　$0.008</text>
+<text x="190" y="416" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Haiku / medium</text>
+<rect x="200" y="402" width="396.7" height="20" fill="#cbd5e1"/>
+<text x="604.7" y="417" font-size="14" fill="#334155">68.4%　$0.005</text>
+<text x="190" y="446" text-anchor="end" font-size="14" font-weight="400" fill="#334155">Haiku / low</text>
+<rect x="200" y="432" width="368.0" height="20" fill="#cbd5e1"/>
+<text x="576.0" y="447" font-size="14" fill="#334155">63.4%　$0.004</text>
+<text x="40" y="540" font-size="12" fill="#64748b">同じ組み合わせでも回によってぶれる。数ポイントの差は、順位の根拠にならない。</text></svg>
